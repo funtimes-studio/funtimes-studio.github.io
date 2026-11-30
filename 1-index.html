@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fun Times | فن تايمز – استوديو ألعاب · لعبة سكر زيادة (Extra Sugar)</title>
+<meta name="description" content="Fun Times: independent mobile game studio. Our first game, Extra Sugar (سكر زيادة), is an Egyptian sweets match-3 puzzle. Download on AppGallery and APKPure. | استوديو ألعاب مستقل. أول ألعابنا سكر زيادة: لعبة ماتش 3 بحلويات مصرية.">
+<link rel="canonical" href="https://alaafahmy297-dev.github.io/funtimes/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#021649">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fun Times – Extra Sugar | سكر زيادة">
+<meta property="og:description" content="Egyptian sweets match-3 puzzle game. Download on AppGallery and APKPure. | لعبة ماتش 3 بحلويات مصرية.">
+<meta property="og:image" content="https://alaafahmy297-dev.github.io/funtimes/assets/og.jpg">
+<meta property="og:url" content="https://alaafahmy297-dev.github.io/funtimes/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Extra Sugar",
+  "alternateName": "سكر زيادة",
+  "applicationCategory": "GameApplication",
+  "genre": "Puzzle",
+  "operatingSystem": "Android 7.0+",
+  "inLanguage": ["ar", "en"],
+  "description": "A colorful match-3 puzzle game full of Egyptian sweets, fun characters, and endless levels. Works offline.",
+  "image": "https://alaafahmy297-dev.github.io/funtimes/assets/extrasugar-icon.png",
+  "author": { "@type": "Organization", "name": "Fun Times" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "url": "https://apkpure.com/extra-sugar/com.alaafahmy.extrasugar"
+}
+</script>
+<style>
+  :root{
+    --navy:#021649; --navy2:#06236b; --teal:#22e3d0; --yellow:#ffd12a; --orange:#ff8a1f;
+    --ink:#f4f7ff; --muted:#b4c2ea; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.16);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--ink); background:var(--navy);
+    font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif; line-height:1.7; font-size:17px;
+    background-image:
+      radial-gradient(900px 500px at 85% -5%, rgba(34,227,208,.18), transparent 60%),
+      radial-gradient(800px 500px at 0% 20%, rgba(255,138,31,.14), transparent 60%);
+    background-repeat:no-repeat;
+  }
+  html[lang="en"] body{font-family:"Poppins","Segoe UI",Arial,sans-serif; font-size:16px}
+  /* language switching: show only the active language */
+  html[lang="ar"] .en{display:none !important}
+  html[lang="en"] .ar{display:none !important}
+  a{color:inherit}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  /* top bar */
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+  .brand img{width:46px;height:46px;border-radius:12px}
+  .lang{
+    border:1.5px solid var(--line);background:var(--card);color:var(--ink);
+    padding:7px 16px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer
+  }
+  .lang:hover{border-color:var(--teal)}
+  /* hero */
+  .hero{text-align:center;padding:10px 0 34px}
+  .hero img.logo{width:min(300px,68vw);height:auto;border-radius:36px}
+  .hero h1{margin:6px 0 4px;font-size:clamp(1.9rem,6vw,2.8rem);font-weight:800;line-height:1.2}
+  .hero p{margin:0 auto;max-width:520px;color:var(--muted)}
+  /* section heading */
+  h2{font-size:1.5rem;margin:48px 0 16px;font-weight:800}
+  h2 span.dot{color:var(--yellow)}
+  /* game card */
+  .game{
+    display:grid;grid-template-columns:132px 1fr;gap:22px;align-items:center;
+    background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04));
+    border:1px solid var(--line);border-radius:28px;padding:24px;
+    box-shadow:0 24px 60px rgba(0,0,0,.35);
+  }
+  .game .icon{width:132px;height:132px;border-radius:30px;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+  .game h3{margin:0;font-size:1.7rem;font-weight:800;line-height:1.25}
+  .game h3 small{display:block;font-size:1rem;color:var(--teal);font-weight:600;margin-top:2px}
+  .game p{margin:10px 0 12px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px;padding:0;list-style:none}
+  .chips li{background:rgba(34,227,208,.12);border:1px solid rgba(34,227,208,.4);color:#c9fff9;
+    padding:3px 12px;border-radius:999px;font-size:.85rem}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+  .btn{
+    display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
+    min-width:176px;padding:10px 20px;border-radius:16px;text-decoration:none;border:2px solid transparent;
+    font-weight:800;line-height:1.25;transition:transform .15s ease, box-shadow .15s ease
+  }
+  .btn small{font-size:.78rem;font-weight:500;opacity:.85}
+  .btn b{font-size:1.2rem}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.4)}
+  .btn.ag{background:#0b0b10;border-color:#e8e8f0;color:#fff}
+  .btn.ap{background:#23a86b;color:#fff}
+  .btn.ut{background:transparent;border:2px dashed var(--line);color:var(--muted);cursor:default;pointer-events:none}
+  .btn:focus-visible,.lang:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+  /* screenshots */
+  .shots{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  .shots img{height:min(460px,64vh);width:auto;border-radius:20px;border:1px solid var(--line);scroll-snap-align:center;flex:0 0 auto;background:#0a1a55}
+  /* videos */
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .vid{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:14px;text-align:center}
+  .vid video{width:100%;max-height:560px;border-radius:16px;background:#000;aspect-ratio:9/16;object-fit:contain}
+  .vid p{margin:10px 4px 2px;color:var(--muted);font-size:.95rem}
+  /* about + footer */
+  .about{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px 24px;color:var(--muted)}
+  footer{margin:56px 0 30px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;text-align:center}
+  footer a{color:var(--teal)}
+  footer .sp{margin:0 8px;opacity:.5}
+  @media (max-width:680px){
+    .game{grid-template-columns:1fr;text-align:center;justify-items:center}
+    .chips,.btns{justify-content:center}
+    .videos{grid-template-columns:1fr}
+    .btn{width:100%}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="bar">
+    <a class="brand" href="#top" aria-label="Fun Times">
+      <img src="assets/favicon.png" alt="" width="46" height="46">
+      <span>Fun Times</span>
+    </a>
+    <button class="lang" id="langBtn" type="button" aria-label="Change language | تغيير اللغة">
+      <span class="ar">English</span><span class="en">العربية</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="logo" src="assets/logo.png" alt="Fun Times logo" width="300" height="300">
+      <h1>
+        <span class="ar">ألعاب حلوة… لوقت حلو</span>
+        <span class="en">Games made for fun times</span>
+      </h1>
+      <p>
+        <span class="ar">استوديو ألعاب مستقل بيصنع ألعاب موبايل بسيطة وممتعة.</span>
+        <span class="en">An independent studio making simple, joyful mobile games.</span>
+      </p>
+    </section>
+
+    <section aria-labelledby="game-h">
+      <h2 id="game-h"><span class="dot">●</span>
+        <span class="ar">أول ألعابنا</span><span class="en">Our first game</span>
+      </h2>
+      <article class="game">
+        <img class="icon" src="assets/extrasugar-icon.png" alt="Extra Sugar icon" width="132" height="132">
+        <div>
+          <h3>سكر زيادة <small>Extra Sugar</small></h3>
+          <p>
+            <span class="ar">لعبة ألغاز ماتش 3 مليانة حلويات مصرية وشخصيات حلوة ومراحل مبتخلصش. حرّك الحلويات، كوّن قطع خاصة وكومبوهات، وكمّل المراحل واجمع النجوم.</span>
+            <span class="en">A colorful match-3 puzzle game full of Egyptian sweets, fun characters, and levels that never run out. Swap sweets, build special pieces and combos, and collect stars.</span>
+          </p>
+          <ul class="chips">
+            <li><span class="ar">ألغاز</span><span class="en">Puzzle</span></li>
+            <li><span class="ar">عربي + English</span><span class="en">Arabic + English</span></li>
+            <li><span class="ar">بدون إنترنت</span><span class="en">Works offline</span></li>
+            <li>Android 7.0+</li>
+          </ul>
+          <div class="btns">
+            <a class="btn ag" href="https://appgallery.cloud.huawei.com/ag/n/app/C119946709?locale=en_US&amp;source=appshare&amp;subsource=C119946709&amp;shareTo=com.android.bluetooth&amp;shareFrom=appmarket&amp;shareIds=ce2100c432cb40cdba2b07d2a433193a_com.android.bluetooth&amp;callType=SHARE" target="_blank" rel="noopener">
+              <small><span class="ar">حمّلها من</span><span class="en">Download on</span></small>
+              <b>AppGallery</b>
+            </a>
+            <a class="btn ap" href="https://apkpure.com/extra-sugar/com.alaafahmy.extrasugar" target="_blank" rel="noopener">
+              <small><span class="ar">حمّلها من</span><span class="en">Download on</span></small>
+              <b>APKPure</b>
+            </a>
+            <span class="btn ut" aria-disabled="true">
+              <small><span class="ar">قريباً على</span><span class="en">Coming soon on</span></small>
+              <b>Uptodown</b>
+            </span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section aria-labelledby="shots-h">
+      <h2 id="shots-h"><span class="dot">●</span>
+        <span class="ar">لقطات من اللعبة</span><span class="en">Screenshots</span>
+      </h2>
+      <div class="shots" tabindex="0">
+        <img src="assets/shots/shot1.jpg" alt="Extra Sugar – main menu" loading="lazy" width="270" height="480">
+        <img src="assets/shots/shot2.jpg" alt="Extra Sugar – level map" loading="lazy" width="270" height="480">
+        <img src="assets/shots/shot3.jpg" alt="Extra Sugar – gameplay" loading="lazy" width="270" height="480">
+        <img src="assets/shots/shot4.jpg" alt="Extra Sugar – special pieces" loading="lazy" width="270" height="480">
+        <img src="assets/shots/shot5.jpg" alt="Extra Sugar – combo" loading="lazy" width="270" height="480">
+      </div>
+    </section>
+
+    <section aria-labelledby="vid-h">
+      <h2 id="vid-h"><span class="dot">●</span>
+        <span class="ar">فيديوهات اللعبة</span><span class="en">Videos</span>
+      </h2>
+      <div class="videos">
+        <figure class="vid" style="margin:0">
+          <video controls playsinline preload="none" poster="assets/video/promo-v2.jpg">
+            <source src="assets/video/promo-v2.mp4" type="video/mp4">
+          </video>
+          <p><span class="ar">الفيديو الترويجي – نسخة AppGallery</span><span class="en">Promo video – AppGallery edition</span></p>
+        </figure>
+        <figure class="vid" style="margin:0">
+          <video controls playsinline preload="none" poster="assets/video/promo-v3.jpg">
+            <source src="assets/video/promo-v3.mp4" type="video/mp4">
+          </video>
+          <p><span class="ar">الفيديو الترويجي – نسخة APKPure وUptodown</span><span class="en">Promo video – APKPure &amp; Uptodown edition</span></p>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="about-h">
+      <h2 id="about-h"><span class="dot">●</span>
+        <span class="ar">عن الاستوديو</span><span class="en">About the studio</span>
+      </h2>
+      <div class="about">
+        <span class="ar">Fun Times استوديو ألعاب مستقل من مصر. بنعمل ألعاب موبايل خفيفة وجميلة بتشتغل من غير إنترنت، وبنبدأ بسكر زيادة. تابعنا لأي ألعاب جاية.</span>
+        <span class="en">Fun Times is an independent game studio from Egypt. We make light, good-looking mobile games that work offline, starting with Extra Sugar. Stay tuned for more games.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://alaafahmy297-dev.github.io/extrasugar-privacy/" target="_blank" rel="noopener">
+      <span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span>
+    </a>
+    <span class="sp">|</span>
+    <span>© 2026 Fun Times</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var html=document.documentElement, btn=document.getElementById('langBtn');
+  function set(l){
+    html.lang=l; html.dir=(l==='ar')?'rtl':'ltr';
+    document.title=(l==='ar')?'Fun Times | فن تايمز – سكر زيادة':'Fun Times – Extra Sugar | Egyptian sweets match-3';
+    try{localStorage.setItem('ft-lang',l)}catch(e){}
+  }
+  var saved=null; try{saved=localStorage.getItem('ft-lang')}catch(e){}
+  if(saved==='en'||saved==='ar'){set(saved)}
+  btn.addEventListener('click',function(){set(html.lang==='ar'?'en':'ar')});
+})();
+</script>
+</body>
+</html>
